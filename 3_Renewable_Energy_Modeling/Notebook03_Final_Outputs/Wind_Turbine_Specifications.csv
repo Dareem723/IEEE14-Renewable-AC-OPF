@@ -1,0 +1,9 @@
+Parameter,Value
+Turbine model,Vestas V80
+Rated electrical capacity,2000 kW
+Rotor diameter,80 m
+Hub height,78 m
+Rotor swept area,5026.55 m²
+Cut-in speed,4.0 m/s
+Rated wind speed,15.0 m/s
+Cut-out speed,25.0 m/s
